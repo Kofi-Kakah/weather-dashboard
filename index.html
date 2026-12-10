@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A seven-day weather dashboard rendered with JavaScript.">
   <title>WeatherNow: City Weather Dashboard</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <main class="app">
@@ -12,83 +14,32 @@
       <h1 class="app-title">WeatherNow</h1>
       <form class="search-form" id="search-form" role="search">
         <label class="search-label" for="city-input">City name</label>
-        <input class="search-input" id="city-input" type="text" name="city" placeholder="Search for a city" autocomplete="off">
+        <input class="search-input" id="city-input" type="text" name="city" placeholder="Search for a city" autocomplete="off" aria-describedby="search-message">
         <button class="search-button" type="submit">Search</button>
       </form>
+      <p class="search-message" id="search-message" role="status" aria-live="polite"></p>
+      <button class="unit-toggle" id="unit-toggle" type="button" aria-label="Switch to Fahrenheit">Show °F</button>
     </header>
 
     <section class="current-card" aria-labelledby="current-heading">
-      <h2 class="current-city" id="current-heading">Monrovia, LR</h2>
-      <p class="current-date">Monday, 7 December</p>
+      <h2 class="current-city" id="current-heading"></h2>
+      <p class="current-date"></p>
       <div class="current-main">
-        <span class="current-icon" role="img" aria-label="Partly cloudy">⛅</span>
-        <p class="current-temp">29°C</p>
+        <span class="current-icon" role="img"></span>
+        <p class="current-temp"></p>
       </div>
-      <p class="current-conditions">Partly cloudy</p>
+      <p class="current-conditions"></p>
       <dl class="current-details">
-        <div class="detail">
-          <dt>Wind</dt>
-          <dd class="current-wind">14 km/h</dd>
-        </div>
-        <div class="detail">
-          <dt>Humidity</dt>
-          <dd class="current-humidity">78%</dd>
-        </div>
-        <div class="detail">
-          <dt>Feels like</dt>
-          <dd class="current-feels">32°C</dd>
-        </div>
+        <div class="detail"><dt>Wind</dt><dd class="current-wind"></dd></div>
+        <div class="detail"><dt>Humidity</dt><dd class="current-humidity"></dd></div>
+        <div class="detail"><dt>Feels like</dt><dd class="current-feels"></dd></div>
       </dl>
     </section>
 
     <section class="forecast" aria-labelledby="forecast-heading">
       <h2 class="forecast-heading" id="forecast-heading">7-day forecast</h2>
-      <ul class="forecast-list">
-        <li class="forecast-card">
-          <p class="forecast-day">Mon</p>
-          <span class="forecast-icon" role="img" aria-label="Partly cloudy">⛅</span>
-          <p class="forecast-max">29°</p>
-          <p class="forecast-min">23°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Tue</p>
-          <span class="forecast-icon" role="img" aria-label="Rain">🌧️</span>
-          <p class="forecast-max">27°</p>
-          <p class="forecast-min">22°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Wed</p>
-          <span class="forecast-icon" role="img" aria-label="Rain">🌧️</span>
-          <p class="forecast-max">26°</p>
-          <p class="forecast-min">22°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Thu</p>
-          <span class="forecast-icon" role="img" aria-label="Cloudy">☁️</span>
-          <p class="forecast-max">28°</p>
-          <p class="forecast-min">23°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Fri</p>
-          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
-          <p class="forecast-max">31°</p>
-          <p class="forecast-min">24°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Sat</p>
-          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
-          <p class="forecast-max">32°</p>
-          <p class="forecast-min">24°</p>
-        </li>
-        <li class="forecast-card">
-          <p class="forecast-day">Sun</p>
-          <span class="forecast-icon" role="img" aria-label="Thunderstorm">⛈️</span>
-          <p class="forecast-max">28°</p>
-          <p class="forecast-min">22°</p>
-        </li>
-      </ul>
+      <ul class="forecast-list" id="forecast-list" aria-label="Seven day weather forecast"></ul>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>

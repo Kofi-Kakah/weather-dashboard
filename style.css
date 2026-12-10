@@ -86,6 +86,20 @@ body {
 
 .search-button:hover { background: var(--accent-dark); }
 
+.unit-toggle {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--accent-dark);
+  cursor: pointer;
+}
+
+.unit-toggle:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+.search-message { flex-basis: 100%; color: var(--accent-dark); min-height: 1.5em; }
+
 .search-input:focus-visible,
 .search-button:focus-visible {
   outline: 3px solid var(--accent-dark);
