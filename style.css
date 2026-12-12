@@ -85,6 +85,10 @@ body {
 }
 
 .search-button:hover { background: var(--accent-dark); }
+.search-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
 
 .unit-toggle {
   font: inherit;
