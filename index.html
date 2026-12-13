@@ -19,10 +19,15 @@
       </form>
       <p class="search-message" id="search-message" role="status" aria-live="polite"></p>
       <button class="unit-toggle" id="unit-toggle" type="button" aria-label="Switch to Fahrenheit">Show °F</button>
+      <section class="saved-section" aria-labelledby="saved-heading">
+        <h2 id="saved-heading">Saved cities</h2>
+        <ul class="saved-list" id="saved-list" aria-label="Saved cities"></ul>
+        <p class="saved-empty" id="saved-empty">Save a city to get back to it quickly.</p>
+      </section>
     </header>
 
     <section class="current-card" aria-labelledby="current-heading">
-      <h2 class="current-city" id="current-heading"></h2>
+      <div class="city-title-row"><h2 class="current-city" id="current-heading"></h2><button class="save-city" id="save-city" type="button">☆ Save city</button></div>
       <p class="current-date"></p>
       <div class="current-main">
         <span class="current-icon" role="img"></span>

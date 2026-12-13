@@ -1,20 +1,22 @@
 # WeatherNow: City Weather Dashboard
 
-A live weather dashboard powered by the Open-Meteo API, with Celsius/Fahrenheit conversion and city search.
+A responsive weather dashboard built with vanilla JavaScript and the free [Open-Meteo APIs](https://open-meteo.com/).
 
-## What's included
-- Live city search through Open-Meteo geocoding and forecast APIs
-- Loading, city-not-found, and network error states
-- Search button disabled while a request is in progress
-- Current-weather card (city, temperature, conditions, wind, humidity)
-- Seven forecast cards created from live daily weather data
-- Celsius/Fahrenheit toggle (live values remain stored in Celsius)
-- Accessible search form with empty-input validation
+**Live app:** https://kofi-kakah.github.io/weather-dashboard/
 
-## Run it
-Open `index.html` in your browser.
+## Features
 
-## Data source
-The app uses:
-- `https://geocoding-api.open-meteo.com/v1/search` to convert a city name into coordinates
-- `https://api.open-meteo.com/v1/forecast` to retrieve current weather and a seven-day forecast
+- Search cities and view current conditions plus a seven-day forecast.
+- Save favourite cities, load them in one click, and remove them. Saved cities persist in localStorage.
+- Restore the most recently viewed city and chosen Celsius or Fahrenheit unit.
+- Responsive layout sized for mobile, with keyboard accessible controls and visible focus states.
+- Clear loading, empty search, not found, and connection error messages.
+
+## Run locally
+
+Open `index.html` in a browser. City search requires an internet connection; the dashboard starts with sample weather for Monrovia.
+
+## Data sources
+
+- [Open-Meteo geocoding API](https://geocoding-api.open-meteo.com/v1/search)
+- [Open-Meteo forecast API](https://api.open-meteo.com/v1/forecast)

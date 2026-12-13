@@ -110,6 +110,21 @@ body {
   outline-offset: 2px;
 }
 
+button { touch-action: manipulation; }
+button:focus-visible, input:focus-visible { outline: 3px solid #f4b942; outline-offset: 3px; }
+button:disabled { opacity: 0.7; cursor: default; }
+.saved-section { flex: 1 0 100%; }
+.saved-section h2 { font-size: 1rem; margin-bottom: 0.5rem; }
+.saved-list { display: flex; flex-wrap: wrap; gap: 0.55rem; list-style: none; }
+.saved-item { display: flex; align-items: center; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.city-chip, .remove-city, .save-city { font: inherit; cursor: pointer; }
+.city-chip { border: 0; padding: 0.45rem 0.8rem; color: var(--accent-dark); background: transparent; font-weight: 600; }
+.remove-city { border: 0; border-left: 1px solid var(--border); background: transparent; color: var(--ink-soft); padding: 0.35rem 0.65rem; font-size: 1.15rem; }
+.saved-empty { color: var(--ink-soft); font-size: 0.9rem; }
+.city-title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem; }
+.save-city { border: 1px solid rgba(255,255,255,.75); border-radius: 999px; background: rgba(255,255,255,.14); color: white; padding: .45rem .8rem; font-weight: 600; }
+.save-city:hover:not(:disabled) { background: rgba(255,255,255,.27); }
+
 /* Current weather */
 .current-card {
   display: flex;
@@ -185,7 +200,17 @@ body {
 .forecast-min { color: var(--ink-soft); }
 
 @media (max-width: 520px) {
-  .current-icon, .current-temp { font-size: 3.5rem; }
+  body { padding: 1rem 0.75rem 2rem; }
+  .app { gap: 1rem; }
+  .current-icon, .current-temp { font-size: 3.25rem; }
+  .current-city { font-size: 1.4rem; overflow-wrap: anywhere; }
+  .current-card { padding: 1.5rem 1rem; }
+  .current-details { gap: 1rem; }
+  .detail { flex: 1 1 28%; min-width: 75px; }
+  .forecast-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; overflow: visible; }
+  .forecast-card { min-width: 0; padding: .75rem .25rem; }
+  .forecast-icon { font-size: 1.65rem; }
+  .search-button, .unit-toggle { min-height: 44px; }
   .app-header { flex-direction: column; align-items: stretch; }
   .search-form { max-width: none; }
 }
